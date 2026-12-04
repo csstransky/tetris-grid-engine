@@ -46,13 +46,13 @@ Line 2: T1,Z3,I4 (height 4)
 
 ## Run
 
-The assessment input is in `inputs/input.txt`.
+The sample input is in `input.txt`.
 
 ### Linux
 
 ```sh
 chmod +x ./tetris
-./tetris < inputs/input.txt
+./tetris < input.txt
 ```
 
 ### macOS
@@ -61,13 +61,13 @@ The same shell command works on macOS:
 
 ```sh
 chmod +x ./tetris
-./tetris < inputs/input.txt
+./tetris < input.txt
 ```
 
 ### Windows PowerShell
 
 ```powershell
-Get-Content .\inputs\input.txt | py .\tetris
+Get-Content .\input.txt | py .\tetris
 ```
 
 The CLI reads from standard input and writes only the resulting heights to
